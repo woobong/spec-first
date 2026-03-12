@@ -1,0 +1,25 @@
+{
+  "name": "spec-first",
+  "version": "1.0.0",
+  "description": "Write specs before code, use specs as AI behavioral constraints. Prevents hallucination in AI-assisted development.",
+  "keywords": [
+    "claude-code",
+    "ai-coding",
+    "spec-driven",
+    "openapi",
+    "anti-hallucination",
+    "ai-constraints",
+    "specification",
+    "development-methodology"
+  ],
+  "author": "woobong",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woobong/spec-first"
+  },
+  "homepage": "https://github.com/woobong/spec-first#readme",
+  "bugs": {
+    "url": "https://github.com/woobong/spec-first/issues"
+  }
+}
