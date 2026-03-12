@@ -1,0 +1,27 @@
+{
+  "name": "spec-first-marketplace",
+  "owner": {
+    "name": "woobong"
+  },
+  "metadata": {
+    "description": "Spec First - Anti-hallucination methodology for AI-assisted development",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "spec-first",
+      "source": "./",
+      "description": "Write specs before code, use specs as AI behavioral constraints. 4-Phase workflow with dependency-based FUNC splitting, spec changelog, and anti-hallucination document splitting.",
+      "version": "1.0.0",
+      "author": {
+        "name": "woobong"
+      },
+      "homepage": "https://github.com/woobong/spec-first",
+      "repository": "https://github.com/woobong/spec-first",
+      "license": "MIT",
+      "keywords": ["spec-driven", "anti-hallucination", "openapi", "ai-constraints"],
+      "category": "development-methodology",
+      "tags": ["spec", "anti-hallucination", "openapi", "tdd", "ai-coding"]
+    }
+  ]
+}

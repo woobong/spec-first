@@ -74,14 +74,27 @@ FUNC-005: 결제               (의존성: FUNC-004) ┘ Round 3
 
 ## 설치
 
-### Claude Code (Skill)
+### 마켓플레이스 (권장)
+
+```shell
+# 마켓플레이스 추가
+/plugin marketplace add woobong/spec-first
+
+# 플러그인 설치
+/plugin install spec-first@spec-first-marketplace
+```
+
+### GitHub에서 직접 설치
+
+```shell
+/plugin install-from-github woobong/spec-first
+```
+
+### 수동 설치
 
 ```bash
-# 저장소 클론
 git clone https://github.com/woobong/spec-first.git
-
-# Claude Code 스킬 디렉토리에 복사
-cp -r spec-first/skill ~/.claude/skills/spec-first
+cp -r spec-first/skills/spec-first ~/.claude/skills/spec-first
 cp -r spec-first/templates ~/.claude/skills/spec-first/templates
 ```
 
@@ -90,12 +103,12 @@ Claude Code에서 사용:
 /spec-first
 ```
 
-### 수동 사용
+### Claude Code 없이 사용
 
-Claude Code 없이도 사용 가능하다. 템플릿은 어떤 AI 코딩 도구에서든 활용할 수 있다:
+템플릿은 어떤 AI 코딩 도구(Cursor, Copilot 등)에서든 활용 가능:
 
 1. `templates/`를 프로젝트에 복사
-2. `skill/SKILL.md`의 4-Phase 워크플로우를 따라 진행
+2. `skills/spec-first/SKILL.md`의 4-Phase 워크플로우를 따라 진행
 3. 완성된 스펙 문서를 AI 프롬프트의 제약으로 사용
 
 ## 템플릿

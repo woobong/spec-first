@@ -83,14 +83,31 @@ Not every feature needs all 4 phases:
 
 ## Installation
 
-### Claude Code (Skill)
+### Via Marketplace (Recommended)
+
+Add the marketplace and install the plugin:
+
+```shell
+# Add marketplace
+/plugin marketplace add woobong/spec-first
+
+# Install plugin
+/plugin install spec-first@spec-first-marketplace
+```
+
+### Via Direct Plugin Install
+
+```shell
+# Install directly from GitHub
+/plugin install-from-github woobong/spec-first
+```
+
+### Manual Install
 
 ```bash
-# Clone the repository
+# Clone and copy to skills directory
 git clone https://github.com/woobong/spec-first.git
-
-# Copy skill files to Claude Code skills directory
-cp -r spec-first/skill ~/.claude/skills/spec-first
+cp -r spec-first/skills/spec-first ~/.claude/skills/spec-first
 cp -r spec-first/templates ~/.claude/skills/spec-first/templates
 ```
 
@@ -99,12 +116,12 @@ Then use in Claude Code:
 /spec-first
 ```
 
-### Manual Usage
+### Without Claude Code
 
-You don't need Claude Code to use Spec First. The templates work with any AI coding tool:
+The templates work with any AI coding tool (Cursor, Copilot, etc.):
 
 1. Copy `templates/` to your project
-2. Follow the 4-Phase workflow in `skill/SKILL.md`
+2. Follow the 4-Phase workflow in `skills/spec-first/SKILL.md`
 3. Use the completed specs as constraints in your AI prompts
 
 ## Templates
@@ -136,7 +153,10 @@ examples/todo-api/
 
 ```
 spec-first/
-├── skill/                   # Claude Code skill
+├── .claude-plugin/          # Plugin & marketplace config
+│   ├── plugin.json          # Plugin manifest
+│   └── marketplace.json     # Marketplace catalog
+├── skills/spec-first/       # Claude Code skill
 │   ├── SKILL.md             # Main skill document
 │   └── reference.md         # Detailed patterns & examples
 ├── templates/               # Ready-to-use templates
